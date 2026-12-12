@@ -15,7 +15,7 @@ Add CastKit to your project via Swift Package Manager:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/scobuck/CastKit", from: "1.0.0")
+    .package(url: "https://github.com/Highnote-Labs-LLC/CastKit", from: "1.0.0")
 ]
 ```
 
